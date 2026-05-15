@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"/d/Sonu-Dev/Sonique Studio Protfolio\" && ls -la)",
+      "Read(//d/d/Sonu-Dev/**)"
+    ]
+  }
+}
